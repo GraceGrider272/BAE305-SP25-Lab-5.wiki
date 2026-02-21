@@ -43,19 +43,17 @@ During the lab, several circuits were constructed and tested, including an LED d
 
 **Schematics and Pictures**
 
-
+<img width="78" height="288" alt="Screenshot 2026-02-21 at 12 16 23 PM" src="https://github.com/user-attachments/assets/edff032c-1a9a-41a2-99d6-72db0506ac53" />
 > Figure 3 circuit schematic from Lab 5 manual
 
-
+<img width="230" height="329" alt="Screenshot 2026-02-21 at 12 16 54 PM" src="https://github.com/user-attachments/assets/108c88a1-3cb7-45d4-8c69-322e9f61fa42" />
 > Figure 4 circuit schematic from Lab 5 manual
 
-
+<img width="242" height="298" alt="Screenshot 2026-02-21 at 12 17 16 PM" src="https://github.com/user-attachments/assets/be57aeb4-996b-4175-a76a-eb1d2da06651" />
 > Figure 5 circuit schematic from Lab 5 manual
 
-
+<img width="245" height="256" alt="Screenshot 2026-02-21 at 12 17 36 PM" src="https://github.com/user-attachments/assets/d076d7aa-d805-47b8-a31b-735ec1773e04" />
 > Figure 6 circuit schematic from Lab 5 manual
-
-> Photos of breadboard setups 
 
 ## Results
 
@@ -67,9 +65,16 @@ During the lab, several circuits were constructed and tested, including an LED d
 | 2.2Ω | 2.2Ω |
 > Table 1 
 
+![IMG_9605](https://github.com/user-attachments/assets/54fe4e4a-148c-4ee8-b219-19bfb3341fcc)
+> Imagine showing the verification of resistor values 
+
 ### Part 1 - LED Driving Circuits 
 
 **LED Directly Connected to Switch**
+
+![IMG_9606](https://github.com/user-attachments/assets/0ba677ef-15bc-431c-9800-81fca746e448)
+> Image of constructed circuit 
+
 | Test point | Switch On (V) | Switch Off (V) |
 |---|---|---|
 | T2 | 2.012 |4.998 |
@@ -85,6 +90,7 @@ During the lab, several circuits were constructed and tested, including an LED d
 > Table 2 
 
 **LED Through Transistor**
+
 | Test point | Switch On (V) | Switch Off (V) |
 |---|---|---|
 | T2 | 2.040 | 4.987 |
@@ -119,9 +125,59 @@ During the lab, several circuits were constructed and tested, including an LED d
 |**Current Through**|||||
 | Quantity | Dim | Mid 1 | Mid 2 | Bright | 
 | LED1 (IC) | 2.62 mA | 5.58 mA | 10.46 mA | 10.78 mA |
-|R2 (IB) | 0.024 mA | 0.056 mA | 0.089 mA | 0.186 mA |
+| R2 (IB) | 0.024 mA | 0.056 mA | 0.089 mA | 0.186 mA |
 | Gain (IC/IB) | 109 | 100 | 118 | 58 |
 > Table 4
 
 ### Part 2 - Motor Driving Circuit 
 
+![IMG_9609](https://github.com/user-attachments/assets/aa00fbe2-e83a-456a-ad5e-132f08668b85)
+> Image of constructed circuit 
+
+**Controlling Motor Current and Speed**
+|**Test Point Voltages**|||||
+|---|---|---|---|---|
+| Test Point | Slow | Mid 1 | Mid 2 | Fast |
+| T2 | 4.781 | 4.786 | 4.726 | 4.755 | 
+| T3 (VCE) | 1.841 | 1.313 | 0.287 | 0.157 |
+| T5 (VBE) | 0.652 | 0.661 | 0.667 | 0.666 |
+| T6 | 1.063 | 1.147 | 1.302 | 1.554 |
+|**Voltage Across Components**|||||
+| Component | Slow | Mid 1 | Mid 2 | Fast |
+| R1 | 0.217 | 0.212 | 0.272 | 0.243 |
+| LED 1 | 2.940 | 3.473 | 4.439 | 4.598 |
+| R2 | 0.411 | 0.486 | 0.635 | 0.888 |
+|**Current Through**|||||
+| Quantity | Dim | Mid 1 | Mid 2 | Bright | 
+| M1 (IC) | 96.6 mA | 96.4 mA | 123.6 mA | 110.5 mA |
+| R2 (IB) | 0.417 mA | 0.493 mA | 0.644 mA | 0.901 mA |
+| Gain (IC/IB) | 237 | 196 | 192 | 123 |
+>Table 5 
+
+![IMG_9610](https://github.com/user-attachments/assets/e7cac575-32e0-4113-b52a-3fd699f4ba67)
+> Image showing measurements of components 
+
+## Discussion
+
+### Discussion Question 1 
+
+In circuit 1 (LED directly connected to the switch), the LED current was approximately 7.49 mA when the switch was on. In Circuit 2 (LED driven by the transistor), the LED collector current was controlled by the transistor and the base drive current. The transistor circuit allowed the LED current to be controlled using a much smaller base current, demonstrating current amplification. Overall, the transistor-enabled circuit provided better current control and switching behavior compared to the direct-switch configuration. 
+
+### Discussion Question 2
+
+The measured VCE when the LED was fully on was approximately 0.085 V, which is significantly lower than the datasheet macimum saturation voltage of 1.2 V. Because the measdured The measured VCE when the LED was fully on was approximately 0.085 V, which is significantly lower than the datasheet maximum saturation voltage of 1.2 V. Because the measured VCE is very small and close to an ideal switch drop, this indicates that the transistor was operating in the saturation region. In saturation, the transistor behaves like a closed switch, which is the desired operating mode for this application. 
+
+### Discussion Question 3
+
+At the fast setting, the measured VCE was approximately 0.157 V. In the LED bright condition, VCE was approximately 0.085 V. The motor circuit, therefore, had a slightly higher voltage drop across the transistor. This difference is expected because the motor draws significantly more current than the LED. Despite the increase, the VCE values remain very low, indicating that the transistor remains in saturation in both circuits. 
+
+### Discussion Question 4
+
+At the fast setting, the motor current was approximately 110 mA. In comparison, the LED circuit required only about 10.8 mA. Although the switch is rated for up to 200 mA at 30 V, using a transistor switch is preferred. The transistor allows a small control to operate a larger load, reduces heat on the mechanical switch, and is better suited for current to operate handling inductive loads like motors. Therefore, while the switch can carry current, the transistor switch is the preferred and safer design choice. 
+
+
+## Conclusion 
+
+This laboratory exercise demonstrated the practical operation of diodes, LEDs, and bipolar junction transistors as switches and current-control devices. By constructing and testing multiple circuits, the relationship between base current, collector current, and transistor gain was observed experimentally. The measurements confirmed that a small base current can effectively control a much larger collector current, demonstrating the transistor's amplification capability. 
+
+The results also showed that the TIP31C transistor operated in the saturation region when properly driven, as indicated by the low measured VCE values in both the LED and motor circuits. Additionally, the motor control experiment highlighted the advantage of using a transistor switch. Overall, the lab reinforced key concepts of transistor switching behavior, current control, and proper circuit design practices for driving both low- and higher-power loads. 
