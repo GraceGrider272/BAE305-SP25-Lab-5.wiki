@@ -58,5 +58,70 @@ During the lab, several circuits were constructed and tested, including an LED d
 > Photos of breadboard setups 
 
 ## Results
-**Table 1 - Measured Resistor Values**
+
+**Measured Resistor Values**
+| Resistor | Actual Value |
+|---|---|
+| 270Ω | 268.6Ω |
+| 1kΩ | 985.8Ω |
+| 2.2Ω | 2.2Ω |
+> Table 1 
+
+### Part 1 - LED Driving Circuits 
+
+**LED Directly Connected to Switch**
+| Test point | Switch On (V) | Switch Off (V) |
+|---|---|---|
+| T2 | 2.012 |4.998 |
+| T3 | 0 | 3.593 |
+|**Voltage Across Components**|||
+| Component | Switch On (V) | Switch Off (V) |
+| R1 | 2.986 | 0 |
+| LED1 | 2.012 | 1.385 |
+| S1 | 0 | 3.613 |
+|**Current Through**|||
+| Component | Switch On (V) | Switch Off (V) |
+| LED 1 | 7.49mA | 5.15mA |
+> Table 2 
+
+**LED Through Transistor**
+| Test point | Switch On (V) | Switch Off (V) |
+|---|---|---|
+| T2 | 2.040 | 4.987 |
+| T3 (VCE) | 0.019 | 3.631 |
+| T5 (VBE) | 0.686 | -0.582 |
+| T6 | 4.986 | -0.582 |
+|**Voltage Across Components**|||
+| Component | Switch On (V) | Switch Off (V) |
+| R1 | 2.948 | 0 |
+| LED 1 | 2.021 | 1.377 |
+| R2 | 4.312 | 0 |
+| S1 | 0 | 4.987 |
+|**Current Through**|||
+| Component | Switch On (V) | Switch Off (V) |
+| LED 1 (IC) | 0.0707mA | 0.0135mA |
+| R2 (IB) | 0.695mA | 0 |
+> Table 3
+
+**Controlling LED Current Using a Transistor**
+|**Test Point Voltages**|||||
+|---|---|---|---|---|
+| Test Point | Dim | Mid 1 | Mid 2 | Bright |
+| T2 | 4.295 | 3.499 | 2.188 | 2.102 | 
+| T3 (VCE) | 2.378 | 1.591 | 0.201 | 0.085 |
+| T5 (VBE) | 0.575 | 0.594 | 0.613 | 0.617 |
+| T6 | 0.599 | 0.649 | 0.701 | 0.800 |
+|**Voltage Across Components**|||||
+| Component | Dim | Mid 1 | Mid 2 | Bright |
+| R1 | 0.703 | 1.499 | 2.810 | 2.896 |
+| LED 1 | 1.917 | 1.908 | 1.987 | 2.017 |
+| R2 | 0.024 | 0.055 | 0.088 | 0.183 |
+|**Current Through**|||||
+| Quantity | Dim | Mid 1 | Mid 2 | Bright | 
+| LED1 (IC) | 2.62 mA | 5.58 mA | 10.46 mA | 10.78 mA |
+|R2 (IB) | 0.024 mA | 0.056 mA | 0.089 mA | 0.186 mA |
+| Gain (IC/IB) | 109 | 100 | 118 | 58 |
+> Table 4
+
+### Part 2 - Motor Driving Circuit 
 
