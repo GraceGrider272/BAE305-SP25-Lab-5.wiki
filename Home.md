@@ -3,15 +3,15 @@
 ### Submission: 3/2/26
 ***
 
-## Introduction:
+# Introduction:
 
 The goal of this laboratory exercise was to learn the operation of diodes, LEDs, and bipolar junction transistors (BJTs) when used as switches and current-control devices. Particular emphasis was placed on understanding how a transistor can control larger loads, such as LEDs and DC motors, using relatively small base current. 
 
 During the lab, several circuits were constructed and tested, including an LED driven directly by a switch, an LED driven through a transistor, and a motor control circuit using a transistor and a potentiometer. Voltages were measured at multiple test points and used with Ohm's Law to calculate currents and transistor gain. Results showed that the transistor successfully operated in saturation and enabled control of higher-current loads with a small base current. 
 
-## Methods/Tests
+# Methods/Tests
 
-### Equipment and Components
+## Equipment and Components
 
 * Digital Multimeter 
 * DC Power Supply (5V)
@@ -23,9 +23,9 @@ During the lab, several circuits were constructed and tested, including an LED d
 * 1kΩ potentiometer
 * TIP31C transistor 
 
-### Procedure Overview
+## Procedure Overview
 
-**Part 1 - LED Driving Circuits**
+### Part 1 - LED Driving Circuits
 1. Measured actual resistor values using the DMM
 2. Built the direct-switch LED circuit (Figure 3)
 3. Recorded node voltages and calculated LED current
@@ -35,27 +35,31 @@ During the lab, several circuits were constructed and tested, including an LED d
 7. Adjusted the potentiometer to obtain dim midpoint and bright LED conditions
 8. Recorded all voltages and calculated IB, IC, gain, and VCE
 
-**Part 2 - Motor Driving Circuit**
+### Part 2 - Motor Driving Circuit
 1. Replaced R1 with 2.2Ω
 2. Built the transistor motor control circuit (Figure 6)
 3. Adjusted the potentiometer to obtain slow, midpoint, and fast motor speeds 
 4. Measured voltages and calculated current and gain  
 
-**Schematics and Pictures**
+### Schematics and Pictures
 
 <img width="78" height="288" alt="Screenshot 2026-02-21 at 12 16 23 PM" src="https://github.com/user-attachments/assets/edff032c-1a9a-41a2-99d6-72db0506ac53" />
-> Figure 3 circuit schematic from Lab 5 manual
+
+> Figure 1: Circuit schematic from Lab 5 manual
 
 <img width="230" height="329" alt="Screenshot 2026-02-21 at 12 16 54 PM" src="https://github.com/user-attachments/assets/108c88a1-3cb7-45d4-8c69-322e9f61fa42" />
-> Figure 4 circuit schematic from Lab 5 manual
+
+> Figure 2: Circuit schematic from Lab 5 manual
 
 <img width="242" height="298" alt="Screenshot 2026-02-21 at 12 17 16 PM" src="https://github.com/user-attachments/assets/be57aeb4-996b-4175-a76a-eb1d2da06651" />
-> Figure 5 circuit schematic from Lab 5 manual
+
+> Figure 3: Circuit schematic from Lab 5 manual
 
 <img width="245" height="256" alt="Screenshot 2026-02-21 at 12 17 36 PM" src="https://github.com/user-attachments/assets/d076d7aa-d805-47b8-a31b-735ec1773e04" />
-> Figure 6 circuit schematic from Lab 5 manual
 
-## Results
+> Figure 4: Circuit schematic from Lab 5 manual
+
+# Results
 
 **Measured Resistor Values**
 | Resistor | Actual Value |
@@ -63,17 +67,19 @@ During the lab, several circuits were constructed and tested, including an LED d
 | 270Ω | 268.6Ω |
 | 1kΩ | 985.8Ω |
 | 2.2Ω | 2.2Ω |
-> Table 1 
+> Table 1: Measured resistor values
 
 ![IMG_9605](https://github.com/user-attachments/assets/54fe4e4a-148c-4ee8-b219-19bfb3341fcc)
-> Imagine showing the verification of resistor values 
+
+> Figure 5: Image showing the verification of resistor values 
 
 ### Part 1 - LED Driving Circuits 
 
 **LED Directly Connected to Switch**
 
 ![IMG_9606](https://github.com/user-attachments/assets/0ba677ef-15bc-431c-9800-81fca746e448)
-> Image of constructed circuit 
+
+> Figure 6: Image of constructed circuit 
 
 | Test point | Switch On (V) | Switch Off (V) |
 |---|---|---|
@@ -87,7 +93,7 @@ During the lab, several circuits were constructed and tested, including an LED d
 |**Current Through**|||
 | Component | Switch On (V) | Switch Off (V) |
 | LED 1 | 7.49mA | 5.15mA |
-> Table 2 
+> Table 2: Table of Figure 1 circuit calculations
 
 **LED Through Transistor**
 
@@ -107,7 +113,7 @@ During the lab, several circuits were constructed and tested, including an LED d
 | Component | Switch On (V) | Switch Off (V) |
 | LED 1 (IC) | 0.0707mA | 0.0135mA |
 | R2 (IB) | 0.695mA | 0 |
-> Table 3
+> Table 3: Table of Figure 2 circuit calculations
 
 **Controlling LED Current Using a Transistor**
 |**Test Point Voltages**|||||
@@ -127,12 +133,13 @@ During the lab, several circuits were constructed and tested, including an LED d
 | LED1 (IC) | 2.62 mA | 5.58 mA | 10.46 mA | 10.78 mA |
 | R2 (IB) | 0.024 mA | 0.056 mA | 0.089 mA | 0.186 mA |
 | Gain (IC/IB) | 109 | 100 | 118 | 58 |
-> Table 4
+> Table 4: Table of Figure 3 circuit values
 
 ### Part 2 - Motor Driving Circuit 
 
 ![IMG_9609](https://github.com/user-attachments/assets/aa00fbe2-e83a-456a-ad5e-132f08668b85)
-> Image of constructed circuit 
+
+> Figure 7: Image of constructed circuit 
 
 **Controlling Motor Current and Speed**
 |**Test Point Voltages**|||||
@@ -152,12 +159,13 @@ During the lab, several circuits were constructed and tested, including an LED d
 | M1 (IC) | 96.6 mA | 96.4 mA | 123.6 mA | 110.5 mA |
 | R2 (IB) | 0.417 mA | 0.493 mA | 0.644 mA | 0.901 mA |
 | Gain (IC/IB) | 237 | 196 | 192 | 123 |
->Table 5 
+>Table 5: Table of Figure 4 circuit calculations
 
 ![IMG_9610](https://github.com/user-attachments/assets/e7cac575-32e0-4113-b52a-3fd699f4ba67)
-> Image showing measurements of components 
 
-## Discussion
+> Figure 8: Image showing measurements of components 
+
+# Discussion
 
 ### Discussion Question 1 
 
@@ -176,7 +184,7 @@ At the fast setting, the measured VCE was approximately 0.157 V. In the LED brig
 At the fast setting, the motor current was approximately 110 mA. In comparison, the LED circuit required only about 10.8 mA. Although the switch is rated for up to 200 mA at 30 V, using a transistor switch is preferred. The transistor allows a small control to operate a larger load, reduces heat on the mechanical switch, and is better suited for current to operate handling inductive loads like motors. Therefore, while the switch can carry current, the transistor switch is the preferred and safer design choice. 
 
 
-## Conclusion 
+# Conclusion 
 
 This laboratory exercise demonstrated the practical operation of diodes, LEDs, and bipolar junction transistors as switches and current-control devices. By constructing and testing multiple circuits, the relationship between base current, collector current, and transistor gain was observed experimentally. The measurements confirmed that a small base current can effectively control a much larger collector current, demonstrating the transistor's amplification capability. 
 
