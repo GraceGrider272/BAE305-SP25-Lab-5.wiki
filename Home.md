@@ -176,6 +176,22 @@ During the lab, several circuits were constructed and tested, including an LED d
 | Gain (IC/IB) | 109 | 100 | 118 | 58 |
 <figcaption>Table 4: Table of Figure 3 circuit values</figcaption>
 
+<img width="534" height="321" alt="image" src="https://github.com/user-attachments/assets/74269521-67b2-46fb-8a6a-ec74d0ac583b" />
+
+> Figure 7: I-V plot for VT6 v. IB
+
+<img width="533" height="322" alt="image" src="https://github.com/user-attachments/assets/05d46053-91ec-4c8f-a3ac-2437429cdef2" />
+
+> Figure 8: I-V plot for VT6 v. IC
+
+<img width="538" height="314" alt="image" src="https://github.com/user-attachments/assets/256c23bb-7fdd-4836-aab4-2728313f9239" />
+
+> Figure 9: I-V plot for VT6 v. Gain
+
+<img width="534" height="319" alt="image" src="https://github.com/user-attachments/assets/7ba889a0-70e2-497f-8b4e-4075d0177560" />
+
+> Figure 10: I-V plot for VT6 v. VCE
+
 </figure>
 
 ### Part 2 - Motor Driving Circuit 
@@ -183,7 +199,7 @@ During the lab, several circuits were constructed and tested, including an LED d
 <figure>
 
 ![IMG_9609](https://github.com/user-attachments/assets/aa00fbe2-e83a-456a-ad5e-132f08668b85)
-<figcaption>Figure 7: Image of constructed circuit</figcaption>
+<figcaption>Figure 11: Image of constructed circuit</figcaption>
 
 </figure>
 
@@ -215,35 +231,35 @@ During the lab, several circuits were constructed and tested, including an LED d
 <figure>
 
 <img width="534" height="313" alt="image" src="https://github.com/user-attachments/assets/cd0b0d41-499e-4dda-8d41-f7edc38863d0" />
-<figcaption>Figure 8: Graph showing I-V plot of VT6 v. IB</figcaption>
+<figcaption>Figure 12: Graph showing I-V plot of VT6 v. IB</figcaption>
 
 </figure>
 
 <figure>
 
 <img width="523" height="312" alt="image" src="https://github.com/user-attachments/assets/7ebc52de-b1ee-45c6-b766-a9f874fc3410" />
-<figcaption>Figure 9: Graph showing I-V plot of VT6 v. IC</figcaption>
+<figcaption>Figure 13: Graph showing I-V plot of VT6 v. IC</figcaption>
 
 </figure>
 
 <figure>
 
 <img width="530" height="317" alt="image" src="https://github.com/user-attachments/assets/48ca155e-62fd-4f3b-adeb-905d2d2ccc4f" />
-<figcaption>Figure 10: Graph showing I-V plot of VT6 v. Gain</figcaption>
+<figcaption>Figure 14: Graph showing I-V plot of VT6 v. Gain</figcaption>
 
 </figure>
 
 <figure>
 
 <img width="529" height="319" alt="image" src="https://github.com/user-attachments/assets/4789162c-9ce5-4dc4-9ec8-fbb4a11ccaa4" />
-<figcaption>Figure 11: Graph showing I-V plot of VT6 v. VCE</figcaption>
+<figcaption>Figure 15: Graph showing I-V plot of VT6 v. VCE</figcaption>
 
 </figure>
 
 <figure>
 
 ![IMG_9610](https://github.com/user-attachments/assets/e7cac575-32e0-4113-b52a-3fd699f4ba67)
-<figcaption>Figure 12: Image showing measurements of components</figcaption>
+<figcaption>Figure 16: Image showing measurements of components</figcaption>
 
 </figure>
 
