@@ -49,7 +49,7 @@ During the lab, several circuits were constructed and tested, including an LED d
 </figcaption>
 </figure>
 
-
+***
 
 <figure>
  <img width="230" height="329" alt="Screenshot 2026-02-21 at 12 16 54 PM" src="https://github.com/user-attachments/assets/108c88a1-3cb7-45d4-8c69-322e9f61fa42" />
@@ -57,7 +57,7 @@ During the lab, several circuits were constructed and tested, including an LED d
  </figcaption>
 </figure>
 
-
+***
 
 <figure>
 <img width="242" height="298" alt="Screenshot 2026-02-21 at 12 17 16 PM" src="https://github.com/user-attachments/assets/be57aeb4-996b-4175-a76a-eb1d2da06651" />
@@ -65,7 +65,7 @@ During the lab, several circuits were constructed and tested, including an LED d
  </figcaption>
 </figure>
 
-
+***
 
 <figure>
 <img width="245" height="256" alt="Screenshot 2026-02-21 at 12 17 36 PM" src="https://github.com/user-attachments/assets/d076d7aa-d805-47b8-a31b-735ec1773e04" />
