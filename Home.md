@@ -161,9 +161,25 @@ During the lab, several circuits were constructed and tested, including an LED d
 | Gain (IC/IB) | 237 | 196 | 192 | 123 |
 >Table 5: Table of Figure 4 circuit calculations
 
+<img width="534" height="313" alt="image" src="https://github.com/user-attachments/assets/cd0b0d41-499e-4dda-8d41-f7edc38863d0" />
+
+> Figure 8: Graph showing I-V plot of VT6 v. IB
+
+<img width="523" height="312" alt="image" src="https://github.com/user-attachments/assets/7ebc52de-b1ee-45c6-b766-a9f874fc3410" />
+
+> Figure 9: Graph showing I-V plot of VT6 v. IC
+
+<img width="530" height="317" alt="image" src="https://github.com/user-attachments/assets/48ca155e-62fd-4f3b-adeb-905d2d2ccc4f" />
+
+> Figure 10: Graph showing I-V plot of VT6 v. Gain
+
+<img width="529" height="319" alt="image" src="https://github.com/user-attachments/assets/4789162c-9ce5-4dc4-9ec8-fbb4a11ccaa4" />
+
+> Figure 11: Graph showing I-V plot of VT6 v. VCE
+
 ![IMG_9610](https://github.com/user-attachments/assets/e7cac575-32e0-4113-b52a-3fd699f4ba67)
 
-> Figure 8: Image showing measurements of components 
+> Figure 12: Image showing measurements of components 
 
 # Discussion
 
