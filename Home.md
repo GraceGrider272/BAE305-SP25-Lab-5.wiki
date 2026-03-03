@@ -45,33 +45,31 @@ During the lab, several circuits were constructed and tested, including an LED d
 
 <figure>
  <img width="78" height="288" alt="Screenshot 2026-02-21 at 12 16 23 PM" src="https://github.com/user-attachments/assets/edff032c-1a9a-41a2-99d6-72db0506ac53" />
- <figcaption> Figure 1: Circuit schematic from Lab 5 manual     
-</figcaption>
-</figure>
+
+*Figure 1: Circuit schematic from Lab 5 manual*     
 
 ***
 
 <figure>
  <img width="230" height="329" alt="Screenshot 2026-02-21 at 12 16 54 PM" src="https://github.com/user-attachments/assets/108c88a1-3cb7-45d4-8c69-322e9f61fa42" />
- <figcaption> Figure 2: Circuit schematic from Lab 5 manual
- </figcaption>
-</figure>
+
+*Figure 2: Circuit schematic from Lab 5 manual*
+
 
 ***
 
 <figure>
 <img width="242" height="298" alt="Screenshot 2026-02-21 at 12 17 16 PM" src="https://github.com/user-attachments/assets/be57aeb4-996b-4175-a76a-eb1d2da06651" />
-<figcaption> Figure 3: Circuit schematic from Lab 5 manual
- </figcaption>
-</figure>
+
+*Figure 3: Circuit schematic from Lab 5 manual*
+
 
 ***
 
 <figure>
 <img width="245" height="256" alt="Screenshot 2026-02-21 at 12 17 36 PM" src="https://github.com/user-attachments/assets/d076d7aa-d805-47b8-a31b-735ec1773e04" />
-<figcaption> Figure 4: Circuit schematic from Lab 5 manual
- </figcaption>
-</figure>
+
+*Figure 4: Circuit schematic from Lab 5 manual*
 
 # Results
 
@@ -85,7 +83,7 @@ During the lab, several circuits were constructed and tested, including an LED d
 | 1kΩ | 985.8Ω |
 | 2.2Ω | 2.2Ω |
 
-<figcaption>Table 1: Measured resistor values</figcaption>
+*Table 1: Measured resistor values*
 
 </figure>
 
@@ -94,7 +92,7 @@ During the lab, several circuits were constructed and tested, including an LED d
 
 ![IMG_9605](https://github.com/user-attachments/assets/f182a602-a0b0-4e91-9b9e-8e838499053f)
 
-<figcaption>Figure 5: Image of resistor measurements</figcaption>
+*Figure 5: Image of resistor measurements*
 
 </figure>
 
@@ -106,7 +104,7 @@ During the lab, several circuits were constructed and tested, including an LED d
 
 ![IMG_9606](https://github.com/user-attachments/assets/0ba677ef-15bc-431c-9800-81fca746e448)
 
-<figcaption>Figure 6: Image of constructed circuit</figcaption>
+*Figure 6: Image of constructed circuit*
 
 </figure>
 
@@ -125,7 +123,8 @@ During the lab, several circuits were constructed and tested, including an LED d
 |**Current Through**|||
 | Component | Switch On (V) | Switch Off (V) |
 | LED 1 | 7.49mA | 5.15mA |
-<figcaption>Table 2: Table of Figure 1 circuit calculations</figcaption>
+
+*Table 2: Table of Figure 1 circuit calculations*
 
 </figure>
 
@@ -149,7 +148,8 @@ During the lab, several circuits were constructed and tested, including an LED d
 | Component | Switch On (V) | Switch Off (V) |
 | LED 1 (IC) | 0.0707mA | 0.0135mA |
 | R2 (IB) | 0.695mA | 0 |
-<figcaption>Table 3: Table of Figure 2 circuit calculations</figcaption>
+
+*Table 3: Table of Figure 2 circuit calculations*
 
 </figure>
 
@@ -174,23 +174,25 @@ During the lab, several circuits were constructed and tested, including an LED d
 | LED1 (IC) | 2.62 mA | 5.58 mA | 10.46 mA | 10.78 mA |
 | R2 (IB) | 0.024 mA | 0.056 mA | 0.089 mA | 0.186 mA |
 | Gain (IC/IB) | 109 | 100 | 118 | 58 |
-<figcaption>Table 4: Table of Figure 3 circuit values</figcaption>
+
+*Table 4: Table of Figure 3 circuit values*
 
 
 <img width="534" height="321" alt="image" src="https://github.com/user-attachments/assets/74269521-67b2-46fb-8a6a-ec74d0ac583b" />
 
-<figcaption>Figure 7: I-V plot for VT6 v. IB
+*Figure 7: I-V plot for VT6 v. IB*
 
 <img width="533" height="322" alt="image" src="https://github.com/user-attachments/assets/05d46053-91ec-4c8f-a3ac-2437429cdef2" />
-<figcaption>Figure 8: I-V plot for VT6 v. IC
+
+*Figure 8: I-V plot for VT6 v. IC*
 
 <img width="538" height="314" alt="image" src="https://github.com/user-attachments/assets/256c23bb-7fdd-4836-aab4-2728313f9239" />
 
-<figcaption>Figure 9: I-V plot for VT6 v. Gain
+*Figure 9: I-V plot for VT6 v. Gain*
 
 <img width="534" height="319" alt="image" src="https://github.com/user-attachments/assets/7ba889a0-70e2-497f-8b4e-4075d0177560" />
 
-<figcaption>Figure 10: I-V plot for VT6 v. VCE
+*Figure 10: I-V plot for VT6 v. VCE*
 
 </figure>
 
@@ -199,7 +201,8 @@ During the lab, several circuits were constructed and tested, including an LED d
 <figure>
 
 ![IMG_9609](https://github.com/user-attachments/assets/aa00fbe2-e83a-456a-ad5e-132f08668b85)
-<figcaption>Figure 11: Image of constructed circuit</figcaption>
+
+*Figure 11: Image of constructed circuit*
 
 </figure>
 
@@ -224,42 +227,48 @@ During the lab, several circuits were constructed and tested, including an LED d
 | M1 (IC) | 96.6 mA | 96.4 mA | 123.6 mA | 110.5 mA |
 | R2 (IB) | 0.417 mA | 0.493 mA | 0.644 mA | 0.901 mA |
 | Gain (IC/IB) | 237 | 196 | 192 | 123 |
-<figcaption>Table 5: Table of Figure 4 circuit calculations</figcaption>
+
+*Table 5: Table of Figure 4 circuit calculations*
 
 </figure>
 
 <figure>
 
 <img width="534" height="313" alt="image" src="https://github.com/user-attachments/assets/cd0b0d41-499e-4dda-8d41-f7edc38863d0" />
-<figcaption>Figure 12: Graph showing I-V plot of VT6 v. IB</figcaption>
+
+*Figure 12: Graph showing I-V plot of VT6 v. IB*
 
 </figure>
 
 <figure>
 
 <img width="523" height="312" alt="image" src="https://github.com/user-attachments/assets/7ebc52de-b1ee-45c6-b766-a9f874fc3410" />
-<figcaption>Figure 13: Graph showing I-V plot of VT6 v. IC</figcaption>
+
+*Figure 13: Graph showing I-V plot of VT6 v. IC*
 
 </figure>
 
 <figure>
 
 <img width="530" height="317" alt="image" src="https://github.com/user-attachments/assets/48ca155e-62fd-4f3b-adeb-905d2d2ccc4f" />
-<figcaption>Figure 14: Graph showing I-V plot of VT6 v. Gain</figcaption>
+
+*Figure 14: Graph showing I-V plot of VT6 v. Gain*
 
 </figure>
 
 <figure>
 
 <img width="529" height="319" alt="image" src="https://github.com/user-attachments/assets/4789162c-9ce5-4dc4-9ec8-fbb4a11ccaa4" />
-<figcaption>Figure 15: Graph showing I-V plot of VT6 v. VCE</figcaption>
+
+*Figure 15: Graph showing I-V plot of VT6 v. VCE*
 
 </figure>
 
 <figure>
 
 ![IMG_9610](https://github.com/user-attachments/assets/e7cac575-32e0-4113-b52a-3fd699f4ba67)
-<figcaption>Figure 16: Image showing measurements of components</figcaption>
+
+*Figure 16: Image showing measurements of components*
 
 </figure>
 
